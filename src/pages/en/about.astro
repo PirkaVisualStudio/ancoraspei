@@ -34,7 +34,7 @@ const {
 <MainLayout
   lang={lang}
   pageIndex="about/"
-  pageIndexHr="about/"
+  pageIndexHr="o-nama/"
   title={"About us" + siteInfo.map((i) => i.brand_tag)}
   charset={charset}
   description={"Get to know us, what we do and how did we end up here" +
@@ -71,12 +71,15 @@ const {
             everyone who wants to sail a boat the opportunity to dare to set
             sail, gain experience and find safety at the helm.
           </p>
-          <a href="/kontakt/"><div class="btn-fill">KONTAKT</div></a>
+          <a href="/en/contact/"><div class="btn-fill">CONTACT</div></a>
         </div>
         <div class="flex-right">
           <Image
             src={franebozo}
             alt="ancora spei na brodu"
+            widths={[480, 800, 1200, 1600]}
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            quality={70}
             loading="eager"
             class="img-full"
           />

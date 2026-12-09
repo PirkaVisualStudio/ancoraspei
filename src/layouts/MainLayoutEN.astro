@@ -8,12 +8,13 @@ import CookieBanner from "../components/CookieBannerEN.astro";
 import siteInfo from "../data/siteInfo.json";
 
 //image compression
-import { Image } from "astro:assets";
+import { Image, getImage } from "astro:assets";
 import defaultImage from "../images/default/seo.jpg";
 
-//URL for default image file
+//URL for default image file (generated as a real 1200px JPG for social sharing)
+const ogImage = await getImage({ src: defaultImage, format: "jpg", width: 1200 });
 const imageURL = new URL(
-  defaultImage.src,
+  ogImage.src,
   `${siteInfo.map((i) => i.site_url)}`,
 );
 
@@ -60,7 +61,7 @@ const {
     meta: [
       {
         property: "twitter:domain",
-        content: `${siteInfo.map((i) => i.site_url)}`,
+        content: new URL(`${siteInfo.map((i) => i.site_url)}`).hostname,
       },
 
       {
@@ -69,7 +70,7 @@ const {
       },
       {
         name: "twitter:card",
-        content: "image_alt",
+        content: "summary_large_image",
       },
 
       {
@@ -95,7 +96,7 @@ const {
       {
         name: "keywords",
         content:
-          "upravljanje brodom, instrukcije na moru, kako upravljati brodom, sailing akademija, skola skiperavanja",
+          "sailing academy, boating, skipper school, boating instructions",
       },
     ],
   },

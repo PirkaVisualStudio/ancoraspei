@@ -1,13 +1,19 @@
-document.getElementById("to-hr").addEventListener("click", (e) => {
-  // 1 year = 31536000 seconds
-  const maxAge = 60 * 60 * 24 * 365;
-  document.cookie = `lang=hr; path=/; max-age=${maxAge}; SameSite=Lax;`;
-  // Optionally redirect user to /hr
-  window.location.href = "/";
-});
+// Language switch: remember choice and go to the same page in the other language
+function altPath(lang) {
+  const link = document.querySelector(
+    `link[rel="alternate"][hreflang="${lang}"]`,
+  );
+  const fallback = lang === "hr" ? "/" : "/en/";
+  if (!link) return fallback;
+  const path = new URL(link.href).pathname;
+  return /404\/?$/.test(path) ? fallback : path;
+}
 
-document.getElementById("to-en").addEventListener("click", () => {
-  const maxAge = 60 * 60 * 24 * 365;
-  document.cookie = `lang=en; path=/; max-age=${maxAge}; samesite=lax`;
-  window.location.href = "/en";
-});
+function setLang(lang) {
+  const maxAge = 60 * 60 * 24 * 365; // 1 year
+  document.cookie = `lang=${lang}; path=/; max-age=${maxAge}; SameSite=Lax`;
+  window.location.href = altPath(lang);
+}
+
+document.getElementById("to-hr")?.addEventListener("click", () => setLang("hr"));
+document.getElementById("to-en")?.addEventListener("click", () => setLang("en"));

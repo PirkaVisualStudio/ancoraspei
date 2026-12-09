@@ -60,6 +60,10 @@ const {
         src={hero}
         alt="ancora spei splitska vrata"
         loading="eager"
+        fetchpriority="high"
+        widths={[480, 900, 1200]}
+        sizes="(max-width: 1200px) 1200px, 100vw"
+        quality={70}
         class="hero_image"
       />
     </div>
@@ -96,7 +100,7 @@ const {
         <br />
         Cijena: 300€/osoba <br />
         Grupa se formira kad se popune mjesta (3 osobe po tečaju)<br />
-        5h sati na moru<br /> Brod, gorivo i instruktor uključeni u cijenu. <br
+        5 sati na moru<br /> Brod, gorivo i instruktor uključeni u cijenu. <br
         />
         <br />
         Napomena: Ancora Spei ne izdaje nikakve dozvole ni licence za voditelja brodice
@@ -122,10 +126,10 @@ const {
   </section>
 
   <!-- testimonials -->
-  <Image src={franebozo} alt="ancora spei" loading="eager" class="img-full2" />
+  <Image src={franebozo} alt="ancora spei" widths={[640, 900, 1280, 1920, 2560]} sizes="(max-width: 900px) 900px, 100vw" quality={70} loading="lazy" class="img-full2" />
   <!-- img -->
   <section class="hidden-fade section">
-    <Image src={boat} alt="ancora spei" loading="eager" class="img-full2" />
+    <Image src={boat} alt="ancora spei" widths={[640, 900, 1280, 1920, 2560]} sizes="(max-width: 900px) 900px, 100vw" quality={70} loading="lazy" class="img-full2" />
   </section>
 
   <!-- cta 1-->
@@ -139,7 +143,7 @@ const {
         Ancora Spei nudi individualni pristup prema svakom klijentu i njegovim
         potrebama. Naš cilj je prenijeti znanje ali i podijeliti stvarno
         iskustvo i ljubav prema moru. Naši instruktori imaju višegodišnje
-        maritimno iskustvo upravljanja raznim brodicama u svim vremenskim
+        pomorsko iskustvo upravljanja raznim brodicama u svim vremenskim
         uvjetima na Jadranskom moru.
       </p>
       <a href="/kontakt/"><div class="btn-fill">KONTAKT</div></a>
@@ -148,7 +152,7 @@ const {
 
   <!-- img -->
   <section class="hidden-fade section">
-    <Image src={pajet} alt="ancora spei" loading="eager" class="img-full2" />
+    <Image src={pajet} alt="ancora spei" widths={[480, 900, 1280, 1920]} sizes="100vw" quality={70} loading="lazy" class="img-full2" />
   </section>
 
   <!-- cta 2-->

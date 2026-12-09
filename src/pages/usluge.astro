@@ -77,6 +77,9 @@ const {
           <Image
             src={boat}
             alt="ancora spei na brodu"
+            widths={[480, 800, 1200, 1600]}
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            quality={70}
             loading="eager"
             class="img-full"
           />
@@ -92,12 +95,15 @@ const {
           <Image
             src={pajet}
             alt="ancora spei vezanje pajeta"
-            loading="eager"
+            widths={[480, 800, 1200, 1600]}
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            quality={70}
+            loading="lazy"
             class="img-full"
           />
         </div>
         <div class="flex-right section wrapper">
-          <h2 class="txt-label marb-400">MARITIMNE VJEŠTINE</h2>
+          <h2 class="txt-label marb-400">POMORSKE VJEŠTINE</h2>
           <h3 class="body-large padb-900">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut
             temporibus blanditiis alias eaque aspernatur est voluptas sequi id

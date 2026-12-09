@@ -1,0 +1,24 @@
+
+
+[
+    {
+        "name": "Početna",
+        "path": "/"
+    },
+
+    {
+        "name": "O nama",
+        "path": "/o-nama/"
+    },
+
+    {
+        "name": "Usluge",
+        "path": "/usluge/"
+    },
+
+
+    {
+        "name": "kontakt",
+        "path": "/kontakt/"
+    }
+]

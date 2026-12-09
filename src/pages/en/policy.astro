@@ -13,7 +13,6 @@ import { Icon } from "astro-icon/components";
 const {
   title,
   lang,
-  brandTitle,
   charset,
   description,
   canonical,
@@ -29,9 +28,9 @@ const {
   lang={lang}
   pageIndex="policy/"
   pageIndexHr="polica/"
-  title={"Policy privacy" + siteInfo.map((i) => i.brand_tag)}
+  title={"Privacy policy" + siteInfo.map((i) => i.brand_tag)}
   charset={charset}
-  description={"Policy privacy and regulations" +
+  description={"Privacy policy and regulations" +
     siteInfo.map((i) => i.brand_tag)}
   canonical={canonical}
   openGraph={openGraph}
@@ -39,55 +38,52 @@ const {
 >
   <section class="section-nav wrapper">
     <div>
-      <h1 class="h1 padt-200 padb-200 marb-200">Polica privatnosti</h1>
+      <h1 class="h1 padt-200 padb-200 marb-200">Privacy policy</h1>
 
-      <p>{brandTitle}</p>
-
-      <h2 class="h3 padb-200">01. Kolačići (Cookie policy)</h2>
+      <h2 class="h3 padb-200">01. Cookies (Cookie policy)</h2>
       <p class="body padb-200">
-        Internetska stranica <span class="body-bold">ancoraspei.hr</span>
-        koristi kolačiće kako bi poboljšala Vaše iskustvo prilikom pregledavanja sadržaja
-        stranice. Kolačići se privremeno pohranjuju na korisnička računala
-        <span class="body-bold"
-          >isključivo uz pristanak posjetitelja portala.</span
-        > Kolačići nisu štetni za Vaša računala, niti prate Vaše surfanje po internetu,
-        već služe za bolju preglednost stranica ancoraspei.hr.<br />
-        <br />Kolačići nam pomažu pružati, zaštititi i poboljšati naše
-        proizvode, primjerice personalizacijom sadržaja, prilagođavanjem i
-        mjerenjem oglasa. Premda se kolačići koje upotrebljavamo mogu povremeno
-        mijenjati u skladu s poboljšanjima i ažuriranjima, upotrebljavamo ih za
-        sljedeće svrhe:
+        The website <span class="body-bold">ancoraspei.hr</span> uses cookies to
+        improve your experience while browsing its content. Cookies are stored
+        temporarily on users' devices
+        <span class="body-bold">only with the visitor's consent.</span>
+        Cookies are not harmful to your device and do not track your browsing
+        across the internet; they help make ancoraspei.hr easier to use.
+      </p>
+      <p class="body padb-200">
+        Cookies help us provide, protect and improve our services, for example
+        by personalising content and by tailoring and measuring ads. Although
+        the cookies we use may change from time to time as we make improvements
+        and updates, we use them for the following purposes:
       </p>
 
       <ul class="indent padb-400 body">
         <li>
-          &#8226 kako bi se sjetili informacija o Vama, a da nas ne morate
-          stalno podsjećati,
+          &#8226; to remember information about you so you don't have to keep
+          reminding us,
         </li>
-        <li>&#8226 kako bi prilagodili oglase i doživljaj Vama</li>
-        <li>&#8226 kako bi vodili analitiku o posjetima portala</li>
+        <li>&#8226; to tailor ads and your experience to you,</li>
+        <li>&#8226; to keep analytics about visits to the website.</li>
       </ul>
 
       <p class="body padb-400">
-        Kolačići ne sadrže nikakve osobne podatke i ne mogu poslužiti otkrivanju
-        identiteta korisnika/posjetitelja.
+        Cookies do not contain any personal data and cannot be used to reveal
+        the identity of users/visitors.
       </p>
 
-      <h3 class="h5 padb-200">Koliko dugo traju kolačići?</h3>
+      <h3 class="h5 padb-200">How long do cookies last?</h3>
       <p class="body padb-200">
-        Određeni kolačići spremaju se na tri mjeseca dok se pojedini kolačići
-        pohranjuju zauvijek. Prilikom posjeta ancoraspei.hr zatražit ćemo Vašu
-        dozvolu za prikupljanje kolačića i uvijek nas možete odbiti.
+        Some cookies are stored for three months, while others are stored
+        indefinitely. When you visit ancoraspei.hr we will ask for your
+        permission to use cookies, and you can always decline.
+      </p>
+      <p class="body padb-400">
+        You can also delete your cookies at any time in your browser settings.
+      </p>
 
-        <br /><br />
-        Također, uvijek možete izbrisati svoje kolačiće unutar postavki vašeg preglednika.
-
-        <h3 class="h5 padb-200">Kolačići trećih strana</h3>
-        <p class="body padb-200">
-          Koristimo i kolačiće trećih strana, poput Google Analyticsa, Google
-          Adsensea i YouTubea koji nam služe za praćenje posjeta stranica
-          portala.
-        </p>
+      <h3 class="h5 padb-200">Third-party cookies</h3>
+      <p class="body padb-200">
+        We also use third-party cookies, such as Google Analytics and Google Tag
+        Manager, which help us measure visits to the website.
       </p>
     </div>
   </section>

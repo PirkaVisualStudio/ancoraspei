@@ -1,0 +1,187 @@
+---
+//import icons
+import { Icon } from "astro-icon/components";
+
+//import menu data
+import navMenu from "../data/navMenuHR.json";
+
+//image compression
+import { Image } from "astro:assets";
+import navLogo from "../images/logos/ancora_logo_icon_prim.svg";
+---
+
+<header
+  id="navBar"
+  class="nav-bar"
+  data-scroll
+  data-scroll-repeat
+  data-scroll-ignore-fold
+  data-scroll-offset="-100%,-100%"
+  data-scroll-position="end,start"
+  data-scroll-call="scrollNavRemove"
+>
+  <nav
+    class="nav noSelect"
+    id="navMenu"
+    data-scroll
+    data-scroll-repeat
+    data-scroll-ignore-fold
+    data-scroll-offset="-10%,-10%"
+    data-scroll-position="end,start"
+    data-scroll-call="scrollNavChange"
+  >
+    <div class="mobile-menu" id="mobileId">
+      <div class="mobile-container">
+        <ul class="mobile-list wrapper">
+          <div class="mobile-logo">
+            <a href="/">
+              <Image src={navLogo} alt="ancora spei logo submark" />
+            </a>
+          </div>
+          {
+            navMenu.map((i) => (
+              <li class="mobile-link">
+                <a href={i.path}>{i.name}</a>
+              </li>
+            ))
+          }
+          <!-- ============= DROPDOWN ITEM 01 ============= 
+          <li class="dropdown-item">
+            <div class="nav-link dropdown-button">
+              usluge
+              <Icon class="dropdown-arrow" name="mdi:chevron-down" />
+            </div>
+
+            <div class="dropdown-container">
+              <div class="dropdown-content">
+                <div class="dropdown-group">
+                  <ul class="dropdown-list">
+                    <a href="/usluge/videoprodukcija/"
+                      ><li class="dropdown-link">Video produkcija</li></a
+                    >
+                    <a href="/usluge/fotografija/"
+                      ><li class="dropdown-link">Fotografija</li></a
+                    >
+                    <a href="/usluge/dizajn/"
+                      ><li class="dropdown-link">Dizajn</li></a
+                    >
+                    <a href="/usluge/marketing/"
+                      ><li class="dropdown-link">Digitalni marketing</li></a
+                    >
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>-->
+        </ul>
+      </div>
+      <div class="mobile-low-section wrapper">
+        <div class="info-container">
+          <p class="body-bold padb-100">KONTAKT INFORMACIJE</p>
+          <p class="padb-100">
+            mail: <a href="mailto:info@ancoraspei.hr">info@ancoraspei.hr</a>
+          </p>
+          <p class="padb-400">
+            telefon: <a href="tel:00385922897458">+385 92 289 7458</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="container wrapper center">
+      <div class="logo">
+        <a href="/">
+          <Image src={navLogo} alt="ancora spei logo submark" />
+        </a>
+      </div>
+
+      <div class="nav-menu">
+        <ul class="nav-list">
+          {
+            navMenu.map((i) => (
+              <li class="nav-link">
+                <a href={i.path}>{i.name}</a>
+              </li>
+            ))
+          }
+          <!-- ============= DROPDOWN ITEM 01 ============= 
+          <li class="dropdown-item">
+            <div class="nav-link dropdown-button">
+              usluge
+              <Icon class="dropdown-arrow" name="mdi:chevron-down" />
+            </div>
+
+            <div class="dropdown-container">
+              <div class="dropdown-content">
+                <div class="dropdown-group">
+                  <ul class="dropdown-list">
+                    <a href="/usluge/videoprodukcija/"
+                      ><li class="dropdown-link">Video produkcija</li></a
+                    >
+                    <a href="/usluge/fotografija/"
+                      ><li class="dropdown-link">Fotografija</li></a
+                    >
+                    <a href="/usluge/dizajn/"
+                      ><li class="dropdown-link">Digitalni marketing</li></a
+                    >
+                    <a href="/usluge/marketing/"
+                      ><li class="dropdown-link">Dizajn</li></a
+                    >
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>-->
+        </ul>
+      </div>
+
+      <div class="social-nav">
+        <div class="language-selector body-bold">
+          <button id="to-en">EN</button>
+          <p>|</p>
+
+          <button id="to-hr">HR</button>
+
+          <!--  
+          <a href="/" class="lang-active" id="to-en">EN</a> | <a
+            href="/hr/"
+            id="to-hr">HR</a
+          >-->
+        </div>
+        <div class="social-icons">
+          <a
+            href="https://www.instagram.com/ancoraspeiboating/"
+            target="_blank"
+            aria-label="Link to Instagram page"
+            ><Icon
+              class="socialNavIcon"
+              name="ri:instagram-fill"
+              width={28}
+              height={28}
+            /></a
+          >
+          <a
+            href="https://facebook.com/profile.php?id=61593271377088"
+            target="_blank"
+            aria-label="Link to Facebook page"
+            ><Icon
+              class="socialNavIcon"
+              name="ant-design:facebook-filled"
+              width={28}
+              height={28}
+            /></a
+          >
+        </div>
+      </div>
+
+      <div class="nav-toggle" id="navToggle">
+        <Icon class="nav-toggle-menu" name="mdi:menu" width={28} height={28} />
+        <Icon
+          class="nav-toggle-close"
+          name="mdi:close"
+          width={28}
+          height={28}
+        />
+      </div>
+    </div>
+  </nav>
+</header>

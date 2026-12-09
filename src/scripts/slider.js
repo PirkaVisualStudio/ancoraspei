@@ -1,6 +1,7 @@
 import Splide from "@splidejs/splide";
 
-var splide = new Splide(".splide", {
+if (document.querySelector(".splide")) {
+  var splide = new Splide(".splide", {
   type: "loop",
   drag: "free",
   snap: true,
@@ -18,4 +19,5 @@ var splide = new Splide(".splide", {
   updateOnMove: true,
 });
 
-splide.mount();
+  splide.mount();
+}

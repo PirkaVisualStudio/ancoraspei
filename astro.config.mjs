@@ -8,6 +8,9 @@ import siteInfo from "./src/data/siteInfo.json";
 
 // https://astro.build/config
 export default defineConfig({
+  build: {
+    inlineStylesheets: "always",
+  },
   site: `${siteInfo.map((i) => i.site_url)}`,
   integrations: [
     icon(),
