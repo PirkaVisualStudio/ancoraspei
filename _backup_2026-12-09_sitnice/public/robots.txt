@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://pirka.hr/sitemap-0.xml
