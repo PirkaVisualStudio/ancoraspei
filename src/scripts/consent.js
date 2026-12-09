@@ -20,7 +20,7 @@ if (localStorage.getItem("consentMode") === null) {
       hideBanner();
       // PUSH THE DATA TO DATA LAYER FOR GOOGLE TAG
       dataLayer.push({
-        funcionality_storage: "true",
+        functionality_storage: "true",
         ad_storage: "true",
         ad_user_data: "true",
         ad_personalization: "true",
@@ -44,12 +44,15 @@ if (localStorage.getItem("consentMode") === null) {
       hideBanner();
       // PUSH THE DATA TO DATA LAYER FOR GOOGLE TAG
       dataLayer.push({
-        funcionality_storage: "true",
-        ad_storage: document.getElementById("consent-marketing").checked,
-        ad_user_data: document.getElementById("consent-marketing").checked,
-        ad_personalization: document.getElementById("consent-personalization")
-          .checked,
-        analytics_storage: document.getElementById("consent-analytics").checked,
+        functionality_storage: "true",
+        ad_storage: String(document.getElementById("consent-marketing").checked),
+        ad_user_data: String(document.getElementById("consent-marketing").checked),
+        ad_personalization: String(
+          document.getElementById("consent-personalization").checked,
+        ),
+        analytics_storage: String(
+          document.getElementById("consent-analytics").checked,
+        ),
 
         event: "consentEvent",
       });
@@ -68,7 +71,7 @@ if (localStorage.getItem("consentMode") === null) {
       hideBanner();
       // PUSH THE DATA TO DATA LAYER FOR GOOGLE TAG
       dataLayer.push({
-        funcionality_storage: "true",
+        functionality_storage: "true",
         ad_storage: "false",
         ad_user_data: "false",
         ad_personalization: "false",
@@ -83,13 +86,13 @@ if (localStorage.getItem("consentMode") === null) {
 
 function setConsent(consent) {
   const consentMode = {
-    funcionality_storage: consent.necessary ? "granted" : "denied",
+    functionality_storage: consent.necessary ? "granted" : "denied",
     ad_storage: consent.marketing ? "granted" : "denied",
     ad_user_data: consent.marketing ? "granted" : "denied",
     ad_personalization: consent.personalization ? "granted" : "denied",
     analytics_storage: consent.analytics ? "granted" : "denied",
   };
-  gtag("consent", "update", consent);
+  gtag("consent", "update", consentMode);
 
   localStorage.setItem("consentMode", JSON.stringify(consentMode));
 }
@@ -99,7 +102,7 @@ const consentData = JSON.parse(localStorage.getItem("consentMode"));
 // LOAD THE DATA LAYER STATES ON INITIALIZATION
 if (consentData) {
   const fields = [
-    "funcionality_storage",
+    "functionality_storage",
     "ad_storage",
     "ad_user_data",
     "ad_personalization",

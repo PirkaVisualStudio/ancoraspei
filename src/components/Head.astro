@@ -34,7 +34,7 @@ const {
 } = Astro.props;
 ---
 
-<html lang={lang}>
+<head>
   <SEO
     {title}
     {charset}
@@ -86,7 +86,7 @@ const {
     />
   </noscript>
 
-  <!-- Google Tag Manager PROVJERI IMA LI CODE -->
+  <!-- Google Tag Manager -->
   <script is:inline>
     window.dataLayer = window.dataLayer || [];
     function gtag() {
@@ -120,4 +120,4 @@ const {
     })(window, document, "script", "dataLayer", "GTM-WPQBPGZR");
   </script>
   <!-- End Google Tag Manager -->
-</html>
+</head>
